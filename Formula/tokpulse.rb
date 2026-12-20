@@ -1,23 +1,23 @@
 class Tokpulse < Formula
   desc "100% local, zero-telemetry AI coding agent throughput & bottleneck monitor"
   homepage "https://github.com/yoyosan/tokpulse"
-  version "0.1.4"
+  version "0.1.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yoyosan/tokpulse/releases/download/v0.1.4/tokpulse-v0.1.4-aarch64-apple-darwin.tar.gz"
-      sha256 "7b4077b5fdee2f42640994fe8551479e076fd70f8352576662ea2192125edfb0"
+      url "https://github.com/yoyosan/tokpulse/releases/download/v0.1.6/tokpulse-v0.1.6-aarch64-apple-darwin.tar.gz"
+      sha256 "4aae9243c1cfd9e67741426c683bca794241c61f585d27b3a2f4ae906b6aae8c"
     else
-      url "https://github.com/yoyosan/tokpulse/releases/download/v0.1.4/tokpulse-v0.1.4-x86_64-apple-darwin.tar.gz"
-      sha256 "9c30d46f3c1ffc46f8b9928073c291197db6aefc03957bacb81beee6356472d8"
+      url "https://github.com/yoyosan/tokpulse/releases/download/v0.1.6/tokpulse-v0.1.6-x86_64-apple-darwin.tar.gz"
+      sha256 "1175a0c3a0ab16aef927148570d8cdc61b893fa15f0875c6b2cfdc690ee41b46"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/yoyosan/tokpulse/releases/download/v0.1.4/tokpulse-v0.1.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3021a0d52454d939f00decfa21e7d5a32cf68cfc772ec7fe008be7defdbb1286"
+      url "https://github.com/yoyosan/tokpulse/releases/download/v0.1.6/tokpulse-v0.1.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c565beb07d26b8a8a18f2fc55e88800d853d487b8ec31058b2deafd299cfe1f0"
     end
   end
 
@@ -27,11 +27,11 @@ class Tokpulse < Formula
 
   def caveats
     <<~EOS
-      Start the menu bar / tray daemon:
-        tokpulse tray
-
-      Or install login autostart:
+      Start the menu bar / tray app now & at login:
         tokpulse autostart install
+
+      Or run it in the foreground:
+        tokpulse tray
     EOS
   end
 
